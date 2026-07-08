@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0428/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0428/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0428_001-T.yaml, hash: 'sha256:7ec01fd929459ddd8c83dd4e5820bce30bf2f1b33e664357c80934adc0b21572'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0428_001-T.markers.yaml, hash: 'sha256:5707590fee60d51c6ca2088c5ec48e120656514e3949a89970a99ccac0fca8c0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1972
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0428_T_001-0857a14.h.1
+    span:
+    - body
+    - 0
+    - 1972
+  label: 聲明口傳
+  type: section
+  level: 2
+metadata:
+  title: 聲明口傳
+  identifiers:
+    krp: KR6t0428
+    canon: T
+    vol: '84'
+    'no': '2717'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0428.xml
+  edition:
+    short: T
+hash: sha256:0b79bc687bbbff9a4f909e160f07cc3d5748857c78bdbce669e08ff52be14d02
